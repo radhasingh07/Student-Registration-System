@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<form action="register.php" method="POST">
+<h1>Student Registration Form</h1>
+<fieldset>
+<legend>Student Information</legend>
+<label for="first_name">First Name</label>
+<input type="text" id="first_name" name="first_name" placeholder="Enter First Name" required>
+<label for="last_name">Last Name</label>
+<input type="text" id="last_name" name="last_name" placeholder="Enter Last Name" required>
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" name="dob" required>
+<label>Gender</label>
+<div class="gender">
+<input type="radio" id="male" name="gender" value="Male" required>
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="Female">
+<label for="female">Female</label>
+</div>
+<label for="address">Address</label>
+<input type="text" id="address" name="address" placeholder="Enter Address" required>
+<label for="contact">Contact Number</label>
+<input type="tel" id="contact" name="contact" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit Mobile Number" required>
+<label for="alt_contact">Alternative Contact Number</label>
+<input type="tel" id="alt_contact" name="alt_contact" pattern="[0-9]{10}" maxlength="10" placeholder="Optional">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" placeholder="Enter Email" required>
+<label for="alt_email">Alternative Email</label>
+<input type="email" id="alt_email" name="alt_email" placeholder="Optional">
+</fieldset>
+<fieldset>
+<legend>Academic Information</legend>
+<label for="course">Grade / Program Applying For</label>
+<select id="course" name="course" required>
+<option value="">Select Grade</option>
+<option>Pre School</option>
+<option>LKG</option>
+<option>UKG</option>
+<option>1st Grade</option>
+<option>2nd Grade</option>
+<option>3rd Grade</option>
+<option>4th Grade</option>
+<option>5th Grade</option>
+<option>6th Grade</option>
+<option>7th Grade</option>
+<option>8th Grade</option>
+<option>9th Grade</option>
+<option>10th Grade</option>
+<option>11th Grade</option>
+<option>12th Grade</option>
+</select>
+<label for="previous_school">Previous School</label>
+<input type="text"
+id="previous_school"
+name="previous_school"
+placeholder="Previous School Name">
+</fieldset>
+<fieldset>
+<legend>Declaration</legend>
+<input type="checkbox" id="agree" required>
+<label for="agree">
+I confirm that all the information provided above is true to the best of my knowledge.
+</label>
+</fieldset>
+<div class="buttons">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</div>
+</form>
+</div>
+</body>
+</html>
